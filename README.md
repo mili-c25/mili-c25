@@ -8,25 +8,10 @@
 
 ---
 
-## About Me
+| ABOUT ME | MY MOST USED LANGUAGES |
+|:---|:---:|
+| I'm a third-year Electronics and Computer Science undergraduate interested in software engineering, AI and emerging technologies. <br><br> I enjoy building practical applications and learning through hands-on projects. <br><br> **Currently exploring:** <br> Backend development <br> Full-stack engineering <br> Data Structures & Algorithms | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mili-c25&layout=compact&theme=transparent&hide_border=true&hide_title=true&card_width=300)
 
-I'm a third-year Electronics and Computer Science undergraduate interested in software engineering and emerging technologies.
-
-I enjoy building practical applications, exploring AI, and improving my programming skills through hands-on projects.
-
-**Currently focused on:**
-- Backend and full-stack development
-- AI-powered applications
-- Data Structures and Algorithms
-- Problem solving
-
----
-
-## Languages in My Repositories
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mili-c25&layout=compact&theme=transparent&hide_border=true&title_color=A78BFA&text_color=C9D1D9)
-
----
 
 ## Technologies & Tools
 
